@@ -36,7 +36,7 @@ O player de vídeo inclui as seguintes funcionalidades:
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/video-player.git
+https://github.com/samirafq/video-player-completo.git
 cd video-player
 ```
 
@@ -229,7 +229,7 @@ Este projeto está licenciado sob a MIT License - veja o arquivo LICENSE para de
 
 ## Autor
 
-Desenvolvido como parte da Atividade 10 do curso de desenvolvimento web.
+Desenvolvido como parte da Atividade 10 do curso de Multimidia.
 
 ## Suporte
 
